@@ -26,7 +26,7 @@ export default function Navbar() {
     <header className={`nav ${scrolled ? 'nav-scrolled' : ''}`}>
       <div className="nav-inner">
         <a href="#top" className="nav-logo">
-          Shubham<span>.dev</span>
+          Shubham<span></span>
         </a>
 
         <nav className={`nav-links ${open ? 'open' : ''}`}>
