@@ -74,7 +74,7 @@ function SkillCard({ group, items }) {
   return (
     <div
       className={`skill-card reveal ${clicked ? 'clicked' : ''}`}
-      onClick={() => setClicked(true)}
+    
       onAnimationEnd={() => setClicked(false)}
     >
       <h3 className="skill-group">{group}</h3>
