@@ -1,5 +1,5 @@
+import { FiCode } from 'react-icons/fi';
 import { EXPERIENCE } from '../data.js';
-import profile from '../assets/profile.jpg';
 
 export default function Experience() {
   return (
@@ -17,9 +17,7 @@ export default function Experience() {
             <div className="tl2-item reveal" key={job.company + job.period}>
               <div className="tl2-card">
                 <div className="tl2-head">
-                  <span className="tl2-avatar">
-                    <img src={profile} alt="" />
-                  </span>
+                  <span className="tl2-avatar">{job.company.charAt(0)}</span>
                   <div>
                     <h3>{job.role}</h3>
                     <p className="tl2-company">{job.company} · {job.place}</p>
@@ -42,7 +40,7 @@ export default function Experience() {
               </div>
 
               <span className="tl2-dot" aria-hidden="true">
-                <img src={profile} alt="" />
+                <FiCode />
               </span>
 
               <div className="tl2-date">{job.period}</div>
