@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import {
   SiReact, SiNextdotjs, SiRedux, SiReactquery, SiReactrouter, SiJavascript,
   SiTypescript, SiHtml5, SiCss, SiTailwindcss, SiVuedotjs, SiAngular, SiVite,
@@ -55,11 +56,34 @@ const ICONS = {
 
 function Chip({ name }) {
   const [Icon, color] = ICONS[name] || [FaCode, '#a78bfa'];
+  const [pop, setPop] = useState(false);
   return (
-    <span className="chip">
+    <span
+      className={`chip ${pop ? 'pop' : ''}`}
+      onClick={() => setPop(true)}
+      onAnimationEnd={() => setPop(false)}
+    >
       <Icon className="chip-ic" style={{ color }} />
       {name}
     </span>
+  );
+}
+
+function SkillCard({ group, items }) {
+  const [clicked, setClicked] = useState(false);
+  return (
+    <div
+      className={`skill-card reveal ${clicked ? 'clicked' : ''}`}
+      onClick={() => setClicked(true)}
+      onAnimationEnd={() => setClicked(false)}
+    >
+      <h3 className="skill-group">{group}</h3>
+      <div className="chip-wrap">
+        {items.map((it) => (
+          <Chip key={it} name={it} />
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -67,20 +91,16 @@ export default function Skills() {
   return (
     <section id="skills" className="section section-alt">
       <div className="container">
-        <h2 className="section-title reveal">
+        <h2 className="section-title reveal" style={{ justifyContent: 'center' }}>
           <span className="st-num">02.</span> Skills &amp; Tech
         </h2>
+        <p className="section-lead reveal">
+          Technologies I’ve been building with across 6 years of work.
+        </p>
 
         <div className="skills-grid">
           {SKILLS.map((g) => (
-            <div className="skill-card reveal" key={g.group}>
-              <h3 className="skill-group">{g.group}</h3>
-              <div className="chip-wrap">
-                {g.items.map((it) => (
-                  <Chip key={it} name={it} />
-                ))}
-              </div>
-            </div>
+            <SkillCard key={g.group} group={g.group} items={g.items} />
           ))}
         </div>
       </div>

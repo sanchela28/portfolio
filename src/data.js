@@ -62,6 +62,7 @@ export const EXPERIENCE = [
       'Diagnosed a silent config-delivery failure (a stale checksum cache that left devices un-synced with no error surfaced) and fixed converter defects that risked configuration loss.',
       'Designed a ticketing system (~200 tickets/day, 50 km geo-matching) and refactored a monolithic Express backend into 3 microservices (auth, ticketing, notification) with CI/CD and Jest tests.',
     ],
+    skills: ['React 18', 'Redux Toolkit', 'React Router', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Microservices', 'Docker', 'CI/CD', 'Jest'],
   },
   {
     role: 'MERN Stack Developer',
@@ -74,6 +75,7 @@ export const EXPERIENCE = [
       'Localized the app for 2 locales (English US and Persian) with full RTL support.',
       'MaxBox Mail Service — Email Management System: built a MERN mailbox UI with CRUD APIs, request-validation middleware, authenticated routes, and folder-to-folder mail movement keeping per-folder counts accurate.',
     ],
+    skills: ['React', 'Redux', 'Node.js', 'Express', 'MongoDB', 'REST APIs', 'i18n / RTL'],
   },
   {
     role: 'React JS Developer',
@@ -84,6 +86,7 @@ export const EXPERIENCE = [
       'Built a TimeClock dashboard from scratch for employee attendance — clock-in/out tracking and reporting in React.js, backed by Node.js/Express REST APIs.',
       'Developed interactive React.js forms, event handling and multi-page navigation (React Router) for client-facing features.',
     ],
+    skills: ['React', 'Node.js', 'Express', 'React Router'],
   },
   {
     role: 'Software Engineer',
@@ -94,6 +97,7 @@ export const EXPERIENCE = [
       'Developed features in Angular for Good Gamer (a skill-based gaming framework) — components, services and modules in a large existing codebase.',
       'Engineered a reusable Angular data-table module (server-side pagination, multi-column sorting, filtering) used across 10+ admin screens.',
     ],
+    skills: ['Angular', 'TypeScript', 'REST APIs', 'JavaScript'],
   },
 ];
 
